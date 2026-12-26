@@ -1,3 +1,5 @@
+> **Status (2026-12-26):** Template / demo — Cloudflare React Router starter ki copy hai, mera asal project nahi. Ab is par kaam nahi ho raha.
+
 # Welcome to React Router + Cloudflare Workers!
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/react-router-starter-template)
